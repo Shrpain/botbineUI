@@ -1,0 +1,5 @@
+{
+  "name": "Binance Future Auto-Trader Bot",
+  "description": "A professional web interface for monitoring and configuring an automated Binance Futures trading bot with real-time statistics and strategy management.",
+  "requestFramePermissions": []
+}
